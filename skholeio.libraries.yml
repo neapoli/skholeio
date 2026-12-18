@@ -3,15 +3,24 @@ custom-styles:
   css:
     theme:
       css/custom.css: {}
+  # Dopo Bootstrap Italia di Skenografia, così le regole di skholeio vincono.
+  dependencies:
+    - skenografia/cdn
 
 custom-styles-2:
   version: 1.x
   css:
     theme:
       css/custom2.css: {}
+  # Dopo Bootstrap Italia di Skenografia, così le regole di skholeio vincono.
+  dependencies:
+    - skenografia/cdn
 
 custom-styles-3:
   version: 1.x
   css:
     theme:
       css/custom3.css: {}
+  # Dopo Bootstrap Italia di Skenografia, così le regole di skholeio vincono.
+  dependencies:
+    - skenografia/cdn
